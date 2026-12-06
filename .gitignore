@@ -1,0 +1,23 @@
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# ADK local session data
+.adk/
+*.db
+*.db-shm
+*.db-wal
+
+# macOS
+.DS_Store
+
+# Testing and development
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
